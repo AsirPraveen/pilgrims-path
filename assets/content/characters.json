@@ -1,0 +1,42 @@
+{
+  "characters": [
+    {"id": "noah", "name": "Noah", "ref": "Genesis 6-9", "clues": ["I found grace in the eyes of the LORD.", "I had three sons: Shem, Ham and Japheth.", "I sent out a raven and a dove.", "I built an ark of gopher wood."]},
+    {"id": "abraham", "name": "Abraham", "ref": "Genesis 12-25", "clues": ["I left Ur of the Chaldees.", "My name was changed by God.", "I was told my descendants would be as the stars.", "My son Isaac was born when I was a hundred years old."]},
+    {"id": "joseph", "name": "Joseph", "ref": "Genesis 37-50", "clues": ["I was the son of Rachel.", "I interpreted the dreams of a butler and a baker.", "My brothers bowed down before me, as I had dreamed.", "My father gave me a coat of many colours."]},
+    {"id": "jacob", "name": "Jacob", "ref": "Genesis 25-35", "clues": ["I bought a birthright for a bowl of pottage.", "I worked fourteen years to marry Rachel.", "I wrestled until the breaking of the day.", "God renamed me Israel."]},
+
+    {"id": "moses", "name": "Moses", "ref": "Exodus", "clues": ["I was raised in Pharaoh's household.", "I fled to Midian and kept sheep.", "I said I was slow of speech.", "I saw a bush that burned but was not consumed."]},
+    {"id": "aaron", "name": "Aaron", "ref": "Exodus 4-32", "clues": ["I was a spokesman for my younger brother.", "My rod became a serpent before Pharaoh.", "I made a golden calf when the people asked.", "I was the first high priest of Israel."]},
+    {"id": "miriam", "name": "Miriam", "ref": "Exodus 2, 15", "clues": ["I watched over my baby brother among the reeds.", "I am called a prophetess.", "I took a timbrel in my hand.", "I sang after the Red Sea crossing: the horse and his rider hath he thrown into the sea."]},
+
+    {"id": "joshua", "name": "Joshua", "ref": "Joshua", "clues": ["I was the son of Nun.", "I was one of two spies who gave a good report.", "I was told to be strong and of a good courage.", "I led Israel around Jericho for seven days."]},
+    {"id": "rahab", "name": "Rahab", "ref": "Joshua 2, 6", "clues": ["My house was upon the town wall.", "I hid two spies on my roof under stalks of flax.", "I hung a scarlet line in my window.", "I was spared when Jericho fell."]},
+    {"id": "gideon", "name": "Gideon", "ref": "Judges 6-8", "clues": ["I was threshing wheat by the winepress.", "An angel called me a mighty man of valour.", "I asked for a sign with a fleece of wool.", "I defeated Midian with three hundred men, trumpets and pitchers."]},
+    {"id": "samson", "name": "Samson", "ref": "Judges 13-16", "clues": ["I was a Nazarite from birth.", "I killed a lion with my bare hands.", "I told Delilah the secret of my strength.", "I pushed down the pillars of the house of Dagon."]},
+    {"id": "ruth", "name": "Ruth", "ref": "Ruth", "clues": ["I was a Moabitess.", "I would not leave my mother-in-law.", "I gleaned in the fields at harvest time.", "I married Boaz and became great-grandmother of King David."]},
+
+    {"id": "samuel", "name": "Samuel", "ref": "1 Samuel", "clues": ["My mother prayed for me at Shiloh.", "I served in the house of the LORD under Eli.", "I heard my name called in the night.", "I anointed both Saul and David as king."]},
+    {"id": "david", "name": "David", "ref": "1-2 Samuel", "clues": ["I was the youngest son of Jesse.", "I played the harp for King Saul.", "I wrote many of the Psalms.", "I chose five smooth stones from the brook."]},
+    {"id": "solomon", "name": "Solomon", "ref": "1 Kings 1-11", "clues": ["My mother was Bathsheba.", "I asked God for an understanding heart.", "The queen of Sheba came to test me with hard questions.", "I built the first temple in Jerusalem."]},
+    {"id": "elijah", "name": "Elijah", "ref": "1 Kings 17 - 2 Kings 2", "clues": ["Ravens brought me bread and flesh.", "I heard a still small voice.", "I challenged the prophets of Baal.", "I went up by a whirlwind into heaven."]},
+
+    {"id": "daniel", "name": "Daniel", "ref": "Daniel", "clues": ["I refused the king's meat and wine.", "I prayed three times a day toward Jerusalem.", "I read the writing on the wall.", "God shut the lions' mouths for me."]},
+    {"id": "jonah", "name": "Jonah", "ref": "Jonah", "clues": ["I was told to go to Nineveh.", "I boarded a ship to Tarshish instead.", "I was angry when God showed mercy.", "I spent three days and nights inside a great fish."]},
+    {"id": "esther", "name": "Esther", "ref": "Esther", "clues": ["I was raised by my cousin Mordecai.", "I became queen of Persia.", "I said: if I perish, I perish.", "I exposed Haman's plot to destroy my people."]},
+    {"id": "nehemiah", "name": "Nehemiah", "ref": "Nehemiah", "clues": ["I was cupbearer to King Artaxerxes.", "I wept when I heard Jerusalem was in ruins.", "My workers held a weapon in one hand.", "I led the rebuilding of Jerusalem's walls."]},
+
+    {"id": "mary", "name": "Mary, mother of Jesus", "ref": "Luke 1-2", "clues": ["I lived in Nazareth.", "I was espoused to a carpenter.", "I said: behold the handmaid of the Lord.", "I laid my firstborn son in a manger."]},
+    {"id": "john_baptist", "name": "John the Baptist", "ref": "Matthew 3", "clues": ["My father Zacharias could not speak until I was named.", "I wore camel's hair and ate locusts and wild honey.", "I said: prepare ye the way of the Lord.", "I baptized Jesus in the Jordan."]},
+    {"id": "peter", "name": "Peter", "ref": "Gospels, Acts", "clues": ["I was a fisherman, brother of Andrew.", "I walked on water, then began to sink.", "I denied knowing Jesus three times.", "Jesus said he would give me the keys of the kingdom of heaven."]},
+    {"id": "zacchaeus", "name": "Zacchaeus", "ref": "Luke 19", "clues": ["I lived in Jericho.", "I was a chief among the publicans, and rich.", "I promised to restore fourfold what I had taken.", "I was little of stature, so I climbed a sycomore tree."]},
+
+    {"id": "paul", "name": "Paul", "ref": "Acts 9-28", "clues": ["I was a Pharisee from Tarsus.", "I made tents for a living.", "I was blinded on the road to Damascus.", "I wrote many letters to the churches."]},
+    {"id": "stephen", "name": "Stephen", "ref": "Acts 6-7", "clues": ["I was chosen to serve tables.", "I was full of faith and power.", "My face shone as the face of an angel.", "I was the first Christian martyr, stoned while Saul watched."]},
+    {"id": "lydia", "name": "Lydia", "ref": "Acts 16", "clues": ["I was from the city of Thyatira.", "I met with women by a river to pray.", "I invited Paul and his companions to stay at my house.", "I was a seller of purple."]},
+    {"id": "barnabas", "name": "Barnabas", "ref": "Acts 4-15", "clues": ["I was a Levite from Cyprus.", "I sold land and gave the money to the apostles.", "My name means son of consolation.", "I went with Paul on his first missionary journey."]},
+
+    {"id": "timothy", "name": "Timothy", "ref": "Acts 16, 1-2 Timothy", "clues": ["My mother Eunice and grandmother Lois had faith.", "I joined Paul at Lystra.", "I was told: let no man despise thy youth.", "Paul called me his own son in the faith."]},
+    {"id": "john_apostle", "name": "John the apostle", "ref": "Gospel of John, Revelation", "clues": ["My brother was James; we were called sons of thunder.", "At the cross, Jesus gave his mother into my care.", "I am called the disciple whom Jesus loved.", "I saw the visions of Revelation on the isle of Patmos."]},
+    {"id": "onesimus", "name": "Onesimus", "ref": "Philemon", "clues": ["I was once unprofitable.", "I met Paul while he was in bonds.", "Paul sent me back with a letter.", "I was a runaway servant of Philemon."]}
+  ]
+}

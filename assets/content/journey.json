@@ -1,0 +1,53 @@
+{
+  "_note": "Timeline levels list event ids in the CORRECT order; the game shuffles them.",
+  "chapters": [
+    {"id": 1, "title": "Beginnings", "books": "Genesis", "emoji": "🌅", "levels": [
+      {"id": "c1l1", "type": "restore", "title": "Words of Creation", "verses": ["gen1_1", "gen1_27", "gen9_13"]},
+      {"id": "c1l2", "type": "whoami", "title": "Fathers of Faith", "characters": ["noah", "abraham", "jacob"]},
+      {"id": "c1l3", "type": "restore", "title": "Promises Kept", "verses": ["gen12_2", "gen18_14", "gen50_20"]},
+      {"id": "c1l4", "type": "timeline", "title": "From Eden to Egypt", "events": ["creation", "fall", "flood", "babel", "call_abram", "isaac_born", "joseph_sold"]}
+    ]},
+    {"id": 2, "title": "Exodus & Law", "books": "Exodus - Deuteronomy", "emoji": "🔥", "levels": [
+      {"id": "c2l1", "type": "restore", "title": "The Great I AM", "verses": ["exo3_14", "exo14_14", "exo20_3"]},
+      {"id": "c2l2", "type": "whoami", "title": "Leaders in the Desert", "characters": ["moses", "aaron", "miriam"]},
+      {"id": "c2l3", "type": "restore", "title": "The Blessing", "verses": ["exo15_2", "num6_24", "deu6_5", "deu31_6"]},
+      {"id": "c2l4", "type": "timeline", "title": "Out of Egypt", "events": ["moses_basket", "burning_bush", "plagues", "passover", "red_sea", "manna", "sinai", "golden_calf"]}
+    ]},
+    {"id": 3, "title": "The Promised Land", "books": "Joshua - Ruth", "emoji": "🎺", "levels": [
+      {"id": "c3l1", "type": "restore", "title": "Be Strong", "verses": ["jos1_8", "jos1_9", "jos21_45"]},
+      {"id": "c3l2", "type": "whoami", "title": "Heroes and Judges", "characters": ["joshua", "rahab", "gideon", "samson"]},
+      {"id": "c3l3", "type": "restore", "title": "Choose This Day", "verses": ["jos24_15", "jdg6_12", "rut1_16"]},
+      {"id": "c3l4", "type": "timeline", "title": "Conquest and Judges", "events": ["jordan", "jericho", "sun_still", "joshua_farewell", "deborah", "gideon", "samson"]}
+    ]},
+    {"id": 4, "title": "The Kingdom", "books": "1 Samuel - 2 Chronicles", "emoji": "👑", "levels": [
+      {"id": "c4l1", "type": "restore", "title": "Speak, LORD", "verses": ["1sa3_10", "1sa16_7", "1sa17_47"]},
+      {"id": "c4l2", "type": "whoami", "title": "Prophets and Kings", "characters": ["samuel", "david", "solomon", "elijah"]},
+      {"id": "c4l3", "type": "restore", "title": "An Understanding Heart", "verses": ["1ki3_9", "1ch16_34", "2ch7_14"]},
+      {"id": "c4l4", "type": "timeline", "title": "Rise of the Kings", "events": ["samuel_called", "saul_king", "david_anointed", "goliath", "david_king", "temple_built", "kingdom_divides", "carmel"]}
+    ]},
+    {"id": 5, "title": "Poets & Prophets", "books": "Psalms - Malachi", "emoji": "🎵", "levels": [
+      {"id": "c5l1", "type": "restore", "title": "Songs of Trust", "verses": ["psa23_1", "psa46_10", "psa119_105", "pro3_5"]},
+      {"id": "c5l2", "type": "whoami", "title": "Faithful in Exile", "characters": ["daniel", "jonah", "esther", "nehemiah"]},
+      {"id": "c5l3", "type": "restore", "title": "Wings as Eagles", "verses": ["isa40_31", "jer29_11", "mic6_8"]},
+      {"id": "c5l4", "type": "timeline", "title": "Exile and Return", "events": ["jonah_nineveh", "isaiah_vision", "daniel_taken", "handwriting", "return_exile", "esther_queen", "nehemiah_walls"]}
+    ]},
+    {"id": 6, "title": "The Gospels", "books": "Matthew - John", "emoji": "⭐", "levels": [
+      {"id": "c6l1", "type": "restore", "title": "Light of the World", "verses": ["mat5_14", "mat6_33", "mat11_28", "luk1_37"]},
+      {"id": "c6l2", "type": "whoami", "title": "Meeting Jesus", "characters": ["mary", "john_baptist", "peter", "zacchaeus"]},
+      {"id": "c6l3", "type": "restore", "title": "The Way", "verses": ["mar10_27", "joh3_16", "joh14_6"]},
+      {"id": "c6l4", "type": "timeline", "title": "The Life of Jesus", "events": ["annunciation", "nativity", "baptism", "cana", "feeding_5000", "transfiguration", "last_supper", "resurrection"]}
+    ]},
+    {"id": 7, "title": "The Early Church", "books": "Acts", "emoji": "🕊️", "levels": [
+      {"id": "c7l1", "type": "restore", "title": "Power from on High", "verses": ["act1_8", "act2_42", "act4_12"]},
+      {"id": "c7l2", "type": "whoami", "title": "Witnesses", "characters": ["paul", "stephen", "lydia", "barnabas"]},
+      {"id": "c7l3", "type": "restore", "title": "More Blessed to Give", "verses": ["act16_31", "act17_28", "act20_35"]},
+      {"id": "c7l4", "type": "timeline", "title": "To the Ends of the Earth", "events": ["ascension", "pentecost", "stephen", "damascus", "cornelius", "jerusalem_council", "philippi_jail", "shipwreck"]}
+    ]},
+    {"id": 8, "title": "Letters & Revelation", "books": "Romans - Revelation", "emoji": "📜", "levels": [
+      {"id": "c8l1", "type": "restore", "title": "Faith, Hope, Charity", "verses": ["rom8_28", "1co13_13", "eph2_8", "php4_13"]},
+      {"id": "c8l2", "type": "whoami", "title": "Letters and Visions", "characters": ["timothy", "john_apostle", "onesimus"]},
+      {"id": "c8l3", "type": "restore", "title": "All Things New", "verses": ["2ti1_7", "heb11_1", "rev21_4"]},
+      {"id": "c8l4", "type": "timeline", "title": "The Grand Story", "events": ["creation", "red_sea", "jericho", "david_king", "return_exile", "nativity", "resurrection", "pentecost"]}
+    ]}
+  ]
+}
