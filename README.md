@@ -81,18 +81,11 @@ Windows **Smart App Control** blocks Flutter's native tools (`impellerc.exe`, `g
 ## Publishing to Google Play
 
 1. Play Console developer account: **$25 one-time**.
-2. Create an upload key (keep it safe; losing it is painful):
-   ```powershell
-   keytool -genkey -v -keystore $env:USERPROFILE\pilgrims-upload.jks -keyalg RSA -keysize 2048 -validity 10000 -alias upload
-   ```
-3. Create `android/key.properties` (git-ignored):
-   ```
-   storePassword=...
-   keyPassword=...
-   keyAlias=upload
-   storeFile=C:/Users/<you>/pilgrims-upload.jks
-   ```
-4. Build the bundle: `flutter build appbundle --release` → `build/app/outputs/bundle/release/app-release.aab`
+2. **Upload key (done):** `C:\Users\HP\pilgrims-upload.jks`, alias `upload`, owner `CN=Eden Studios`.
+   SHA-256: `0D:90:0D:E5:F1:D1:8A:F4:A3:68:8D:81:99:C6:10:3D:A6:24:4A:6D:07:CE:B8:F9:3E:76:3A:EF:A6:54:04:E9`.
+   Keep a backup of the `.jks` file and its password somewhere safe.
+3. **CI signing (done):** GitHub secrets `KEYSTORE_BASE64`, `KEYSTORE_PASSWORD` and `KEY_ALIAS` are set, so every Actions build is signed with this key. For a local build instead, create a git-ignored `android/key.properties` with `storePassword`, `keyPassword`, `keyAlias=upload` and `storeFile`.
+4. Bundle to upload: `app-release.aab` from the latest green Actions run (Artifacts → `pilgrims-path-android`).
 5. In Play Console: privacy policy URL = `https://<project>.web.app/privacy.html`, complete Data Safety (collects: app activity and user IDs, not shared, not used for ads), content rating (IARC), target audience **13+**.
 6. **New personal accounts must run a closed test with at least 12 testers for 14 days** before production.
 
