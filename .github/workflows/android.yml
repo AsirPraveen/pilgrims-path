@@ -6,7 +6,7 @@ name: Build
 #
 # Optional release signing — add these repository secrets:
 #   KEYSTORE_BASE64   base64 of your upload .jks file
-#   KEYSTORE_PASSWORD, KEY_PASSWORD, KEY_ALIAS
+#   KEYSTORE_PASSWORD, KEY_ALIAS (KEY_PASSWORD optional; defaults to KEYSTORE_PASSWORD)
 # Without them the build is signed with a debug key (fine for testing,
 # not accepted by Google Play).
 
@@ -43,7 +43,7 @@ jobs:
         env:
           KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
           KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
-          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD || secrets.KEYSTORE_PASSWORD }}
           KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
         run: |
           echo "$KEYSTORE_BASE64" | base64 --decode > "$RUNNER_TEMP/upload.jks"
