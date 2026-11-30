@@ -1,11 +1,12 @@
 // Prints which date shows which Daily Verse, and the hidden words.
 // Mirrors DailyPuzzle.forDay (lib/logic/daily_puzzle.dart) without Flutter.
 // Run: dart run design/daily_lookup.dart [days]
+// ignore_for_file: avoid_print
 import 'dart:convert';
 import 'dart:io';
 import 'dart:math';
 
-import '../lib/logic/verse_tokens.dart';
+import 'package:pilgrims_path/logic/verse_tokens.dart';
 
 void main(List<String> args) {
   final days = args.isEmpty ? 60 : int.parse(args.first);
