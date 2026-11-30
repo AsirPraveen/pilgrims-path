@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "35316556504",
+    "project_id": "pilgrims-path-game",
+    "storage_bucket": "pilgrims-path-game.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:35316556504:android:502a1dc180650550132dad",
+        "android_client_info": {
+          "package_name": "com.pilgrimspath.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBPwnSpku1ORTKVqLOlQ_zA0gbJeiVymfA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

@@ -1,4 +1,4 @@
-name: Build Android
+name: Build
 
 # Free cloud build (GitHub Actions). Runs tests, then builds an APK (to install
 # and test) and an AAB (to upload to Google Play). Download them from the run's
@@ -63,3 +63,22 @@ jobs:
           path: |
             build/app/outputs/flutter-apk/app-release.apk
             build/app/outputs/bundle/release/app-release.aab
+
+  web:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          cache: true
+
+      - run: flutter pub get
+      - run: flutter build web --release
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pilgrims-path-web
+          path: build/web
