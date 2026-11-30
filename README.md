@@ -121,8 +121,22 @@ flutter build appbundle --release
 
 Bump `version:` in `pubspec.yaml` (e.g. `1.0.1+2`) and upload.
 
+## Store artwork
+
+Ready to upload, in `store/`:
+- `icon-512.png`: Play Store app icon
+- `feature-graphic-1024x500.png`: feature graphic
+- `screenshots/01_home.png` … `06_timeline.png`: 1080×1920 phone screenshots with captions
+
+To regenerate them:
+1. Icon and feature graphic: `python design/make_art.py`, then `dart run flutter_launcher_icons` for the in-app icons.
+2. Screenshots need a web build in `build/web`, e.g. the `pilgrims-path-web` artifact from GitHub Actions:
+   ```powershell
+   node --experimental-websocket design/screenshots.mjs design/shots.json
+   python design/frame_shots.py
+   ```
+   `design/shots.json` fakes the date (5 Feb 2026 = Proverbs 3:5-6) and seeds sample progress. Firebase calls are blocked, so nothing reaches the live database. `dart run design/daily_lookup.dart` lists which verse appears on which date.
+
 ## Still to do before launch
 
-- App icon and Play Store screenshots/feature graphic (e.g. `flutter_launcher_icons`).
-- Firebase project setup (above).
 - Optional: Firebase App Check (Play Integrity) to harden the leaderboard; Google sign-in so progress survives reinstalls; more verses (the daily pool repeats after 52 days).

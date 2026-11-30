@@ -17,6 +17,9 @@
   },
   "steps": [
     {
+      "shot": "01_home"
+    },
+    {
       "click": [
         331,
         299
@@ -31,7 +34,45 @@
       "after": 900
     },
     {
-      "shot": "probe_daily2"
+      "click": [
+        206,
+        623
+      ],
+      "after": 1200
+    },
+    {
+      "shot": "02_daily"
+    },
+    {
+      "click": [
+        84,
+        511
+      ],
+      "after": 900
+    },
+    {
+      "click": [
+        240,
+        567
+      ],
+      "after": 900
+    },
+    {
+      "click": [
+        203,
+        511
+      ],
+      "after": 900
+    },
+    {
+      "click": [
+        206,
+        567
+      ],
+      "after": 2000
+    },
+    {
+      "shot": "03_result"
     },
     {
       "click": [
@@ -48,6 +89,9 @@
       "after": 1500
     },
     {
+      "shot": "04_journey"
+    },
+    {
       "click": [
         225,
         334
@@ -55,7 +99,21 @@
       "after": 1500
     },
     {
-      "shot": "probe_who"
+      "click": [
+        206,
+        553
+      ],
+      "after": 700
+    },
+    {
+      "click": [
+        206,
+        553
+      ],
+      "after": 1000
+    },
+    {
+      "shot": "05_whoami"
     },
     {
       "click": [
@@ -72,7 +130,7 @@
       "after": 1500
     },
     {
-      "shot": "probe_timeline"
+      "shot": "06_timeline"
     }
   ]
 }
