@@ -52,3 +52,6 @@ app.*.map.json
 *.jks
 *.keystore
 .firebase/
+
+# Generated design renders (re-create with python design/make_art.py)
+/design/out/

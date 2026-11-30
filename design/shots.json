@@ -1,0 +1,78 @@
+{
+  "fakeNow": "2026-02-05T09:00:00",
+  "progress": {
+    "stars": {
+      "c1l1": 3,
+      "c1l2": 3,
+      "c1l3": 2,
+      "c1l4": 3,
+      "c2l1": 3,
+      "c2l2": 2
+    },
+    "daily": {},
+    "lastDaily": "2026-02-04",
+    "streak": 12,
+    "bestStreak": 12,
+    "name": "Hope"
+  },
+  "steps": [
+    {
+      "click": [
+        331,
+        299
+      ],
+      "after": 1500
+    },
+    {
+      "click": [
+        87,
+        511
+      ],
+      "after": 900
+    },
+    {
+      "shot": "probe_daily2"
+    },
+    {
+      "click": [
+        28,
+        28
+      ],
+      "after": 1200
+    },
+    {
+      "click": [
+        335,
+        429
+      ],
+      "after": 1500
+    },
+    {
+      "click": [
+        225,
+        334
+      ],
+      "after": 1500
+    },
+    {
+      "shot": "probe_who"
+    },
+    {
+      "click": [
+        28,
+        28
+      ],
+      "after": 1200
+    },
+    {
+      "click": [
+        194,
+        616
+      ],
+      "after": 1500
+    },
+    {
+      "shot": "probe_timeline"
+    }
+  ]
+}

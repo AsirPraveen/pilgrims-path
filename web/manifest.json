@@ -3,7 +3,7 @@
     "short_name": "Pilgrim's Path",
     "start_url": ".",
     "display": "standalone",
-    "background_color": "#F6ECD6",
+    "background_color": "#14243A",
     "theme_color": "#1F3550",
     "description": "A daily Bible verse puzzle and a journey from Genesis to Revelation.",
     "orientation": "portrait-primary",
